@@ -2,6 +2,21 @@ Welcome to the gitfab2 wiki!
 
 ## DB
 
+### 確認
+
+```
+bundle exec ridgepole -c config/database.yml -E development  --dry-run -f db/schemas/Schemafile
+```
+
+### 適用
+
 ```
 bundle exec ridgepole -c config/database.yml -E development --apply -f db/schemas/Schemafile
 ```
+
+### テスト用
+
+```
+bundle exec ridgepole -c config/database.yml -E test --apply -f db/schemas/Schemafile
+```
+
