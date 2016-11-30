@@ -5,7 +5,7 @@ Welcome to the gitfab2 wiki!
 ### 確認
 
 ```
-bundle exec ridgepole -c config/database.yml -E development  --dry-run -f db/schemas/Schemafile
+bundle exec ridgepole -c config/database.yml -E development  --apply --dry-run -f db/schemas/Schemafile
 ```
 
 ### 適用
