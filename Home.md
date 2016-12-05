@@ -76,3 +76,16 @@ sudo yum -y install java-1.7.0-openjdk.x86_64
 bundle exec rake tmp:clear
 ```
 
+## メモ
+
+### embeds_many :items
+
+`has_many :items, dependent: true`
+
+### embeds_one :item
+
+`has_one :item, dependent: true`
+
+### embedded_in :parent
+
+`belongs_to :parent`
