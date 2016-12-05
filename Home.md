@@ -35,7 +35,7 @@ bundle exec rake sunspot:solr:stop   // Solrを停止させる
 bundle exec rake sunspot:solr:run    // Solrを起動させる
 ```
 
-http://dev.takeyu-web.com:8984/solr/
+http://host.name:8984/solr/
 
 ### Create Core
 
