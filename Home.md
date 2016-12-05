@@ -31,6 +31,6 @@ bundle exec rake sunspot:solr:start
 ### Sunspot::Solr::Server::JavaMissing: You need a Java Runtime Environment to run the Solr server
 
 ```sh
-yum -y install java-1.7.0-openjdk.x86_64
+sudo yum -y install java-1.7.0-openjdk.x86_64
 ```
 
