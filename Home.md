@@ -25,7 +25,12 @@ bundle exec ridgepole -c config/database.yml -E test --apply -f db/schemas/Schem
 sunspot_rails gem
 
 ```sh
-bundle exec rake sunspot:solr:start
+// バックグラウンド
+bin/rake sunspot:solr:start  // Solrを起動させる
+bin/rake sunspot:solr:stop   // Solrを停止させる
+
+// フォアグラウンド
+bin/rake sunspot:solr:run    // Solrを起動させる
 ```
 
 ### Sunspot::Solr::Server::JavaMissing: You need a Java Runtime Environment to run the Solr server
