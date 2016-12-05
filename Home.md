@@ -42,6 +42,7 @@ http://host.name:8984/solr/
 ```sh
 mkdir solr/gitfab2_development
 vi solr/gitfab2_development/core.properties
+vi solr/solr.xml
 ```
 
 ```
