@@ -26,11 +26,11 @@ sunspot_rails gem
 
 ```sh
 // バックグラウンド
-bin/rake sunspot:solr:start  // Solrを起動させる
-bin/rake sunspot:solr:stop   // Solrを停止させる
+bundle exec rake sunspot:solr:start  // Solrを起動させる
+bundle exec rake sunspot:solr:stop   // Solrを停止させる
 
 // フォアグラウンド
-bin/rake sunspot:solr:run    // Solrを起動させる
+bundle exec rake sunspot:solr:run    // Solrを起動させる
 ```
 
 ### Sunspot::Solr::Server::JavaMissing: You need a Java Runtime Environment to run the Solr server
