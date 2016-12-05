@@ -4,19 +4,33 @@ Welcome to the gitfab2 wiki!
 
 ### 確認
 
-```
+```sh
 bundle exec ridgepole -c config/database.yml -E development  --apply --dry-run -f db/schemas/Schemafile --enable-foreigner
 ```
 
 ### 適用
 
-```
+```sh
 bundle exec ridgepole -c config/database.yml -E development --apply -f db/schemas/Schemafile --enable-foreigner
 ```
 
 ### テスト用
 
-```
+```sh
 bundle exec ridgepole -c config/database.yml -E test --apply -f db/schemas/Schemafile --enable-foreigner
+```
+
+## Solr
+
+sunspot_rails gem
+
+```sh
+bundle exec rake sunspot:solr:start
+```
+
+### Sunspot::Solr::Server::JavaMissing: You need a Java Runtime Environment to run the Solr server
+
+```sh
+yum -y install java-1.7.0-openjdk.x86_64
 ```
 
