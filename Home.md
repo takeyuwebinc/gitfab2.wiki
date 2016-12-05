@@ -42,12 +42,24 @@ http://host.name:8984/solr/
 ```sh
 mkdir solr/gitfab2_development
 vi solr/gitfab2_development/core.properties
+mkdir solr/gitfab2_test
+vi solr/gitfab2_test/core.properties
 vi solr/solr.xml
 ```
 
 ```
 configSet=sunspot
 name=gitfab2_development
+```
+
+```
+configSet=sunspot
+name=gitfab2_test
+```
+
+```
+ <core name="gitfab2_development" instanceDir="." dataDir="gitfab2_development/data"/>
+ <core name="gitfab2_test" instanceDir="." dataDir="gitfab2_test/data"/>
 ```
 
 ### Sunspot::Solr::Server::JavaMissing: You need a Java Runtime Environment to run the Solr server
