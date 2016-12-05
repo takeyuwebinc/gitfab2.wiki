@@ -80,11 +80,11 @@ bundle exec rake tmp:clear
 
 ### embeds_many :items
 
-`has_many :items, dependent: true`
+`has_many :items, dependent: :destroy`
 
 ### embeds_one :item
 
-`has_one :item, dependent: true`
+`has_one :item, dependent: :destroy`
 
 ### embedded_in :parent
 
