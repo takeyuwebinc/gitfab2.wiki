@@ -89,3 +89,19 @@ bundle exec rake tmp:clear
 ### embedded_in :parent
 
 `belongs_to :parent`
+
+## reindex
+
+```ruby
+classes = Dir.glob('app/models/*.rb').map{|path| path.to_s.match('.+/(.+?).rb')[1].camelize.constantize}.select{|klass|klass.respond_to?(:reindex)}
+classes.each do |klass|
+  klass.find_each do |obj|
+    begin
+      obj.index!
+    rescue => e
+      puts "#{obj.class.name}:#{obj.id}: #{e.message}(#{e.class.name})"
+    end
+  end
+end
+
+```
