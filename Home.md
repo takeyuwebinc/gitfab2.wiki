@@ -160,3 +160,14 @@ development:
     log_level: INFO
     path: /solr/collection1
 ```
+
+# Direnv
+
+```
+export GITHUB_APP_ID=xxxxxxxxxxxxxxxxxxxx
+export GITHUB_APP_SECRET=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+
+```bash
+direnv allow
+```
